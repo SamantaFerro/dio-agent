@@ -22,3 +22,14 @@ Projeto desenvolvido como desafio prático da [DIO](https://dio.me), transforman
    ```
 2. Abra a pasta `dio-agent` em um *harness* compatível com `AGENTS.md` (testado no **Google Antigravity**).
 3. Inicie uma conversa pedindo revisão de código (ex.: `@app.py`) ou orientações de proteção de servidores.
+
+## 📸 Evidências dos Testes
+
+### 1. Análise de Vulnerabilidade (`@app.py`)
+![Análise de SQL Injection](docs/images/teste-app-py.png)
+
+### 2. Coleta de Contexto antes da Ação (`vulnerability-analysis`)
+![Coleta de Contexto](docs/images/teste-contexto.png)
+
+### 3. Checklist de Hardening (`server-hardening`)
+![Checklist de Hardening](docs/images/teste-hardening.png)
